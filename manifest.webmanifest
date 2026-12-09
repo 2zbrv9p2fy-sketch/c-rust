@@ -1,0 +1,10 @@
+{
+  "name": "C-RUST — Rust Companion",
+  "short_name": "C-RUST",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0f11",
+  "theme_color": "#101113",
+  "lang": "ru",
+  "description": "Инструменты игрока Rust"
+}
